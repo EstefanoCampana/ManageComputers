@@ -21,10 +21,11 @@ public class Desktop implements device{
         this.GPUType = GPUType;
     }
 
-    // Setter
-    public void setGPUType(String GPUType) {
-        this.GPUType = GPUType;
-    }
+    // Cam Rieger - Remove setters to make class immutable
+//    // Setter
+//    public void setGPUType(String GPUType) {
+//        this.GPUType = GPUType;
+//    }
 
     // Getter
     public String getGPUType() {

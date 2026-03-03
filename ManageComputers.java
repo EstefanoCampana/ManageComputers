@@ -212,15 +212,26 @@ public class ManageComputers {
                     System.out.print("Enter screen size:");
                     String screenSize = s.nextLine();
 
+                    // Cam Rieger - classes are now immutable, so setters don't exist and this logic won't work
                     //Get reference to the object in ArrayList<device> to edit
                     //Cast Computer to Laptop for setScreenSize call a few lines of code later
-                    Laptop laptopToEdit = (Laptop)computers.get(computerListNumberToEdit-1);
+                    //Laptop laptopToEdit = (Laptop)computers.get(computerListNumberToEdit-1);
 
-                    //Use setter methods to change mutable object state
-                    laptopToEdit.setCPU(tempComputer.getCPU());
-                    laptopToEdit.setRAM(tempComputer.getRAM());
-                    laptopToEdit.setDisk(tempComputer.getDisk());
-                    laptopToEdit.setScreenSize(screenSize);
+                    // //Use setter methods to change mutable object state
+                    // laptopToEdit.setCPU(tempComputer.getCPU());
+                    // laptopToEdit.setRAM(tempComputer.getRAM());
+                    // laptopToEdit.setDisk(tempComputer.getDisk());
+                    // laptopToEdit.setScreenSize(screenSize);
+                    
+                    // Cam Rieger - For immutable classes, overwrite the existing laptop with a newly created laptop object with
+                    //				all the new properties
+                    computers.set(computerListNumberToEdit - 1,
+                    		new Laptop(
+                    				tempComputer.getCPU(),
+                    				tempComputer.getRAM(),
+                    				tempComputer.getDisk(),
+                    				screenSize)
+                    		);
 
                     break;
 
@@ -235,15 +246,24 @@ public class ManageComputers {
                     System.out.print("Enter GPU:");
                     String GPUType = s.nextLine();
 
+                    // Cam Rieger - classes are now immutable, so setters don't exist and this logic won't work
                     //Get reference to the object in ArrayList<device> to edit
                     //Cast Computer to Laptop for setScreenSize call a few lines of code later
-                    Desktop desktopToEdit = (Desktop)computers.get(computerListNumberToEdit-1);
+                    //Desktop desktopToEdit = (Desktop)computers.get(computerListNumberToEdit-1);
 
                     //Use setter methods to change mutable object state
-                    desktopToEdit.setCPU(tempComputer.getCPU());
-                    desktopToEdit.setRAM(tempComputer.getRAM());
-                    desktopToEdit.setDisk(tempComputer.getDisk());
-                    desktopToEdit.setGPUType(GPUType);
+                    //desktopToEdit.setCPU(tempComputer.getCPU());
+                    //desktopToEdit.setRAM(tempComputer.getRAM());
+                    //desktopToEdit.setDisk(tempComputer.getDisk());
+                    //desktopToEdit.setGPUType(GPUType);
+                    
+                    computers.set(computerListNumberToEdit - 1,
+                    		new Desktop(
+                    				tempComputer.getCPU(),
+                    				tempComputer.getRAM(),
+                    				tempComputer.getDisk(),
+                    				GPUType)
+                    		);
 
                     break;
 

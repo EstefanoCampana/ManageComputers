@@ -16,18 +16,19 @@ public class Computer implements device{
         this.disk=disk;
     }
 
-    //Setters
-    public void setCPU(String CPU) {
-        this.CPU=CPU;
-    }
-
-    public void setRAM(String RAM) {
-        this.RAM=RAM;
-    }
-
-    public void setDisk(String disk) {
-        this.disk=disk;
-    }
+    // Cam Rieger - Remove setters to make class immutable
+//    //Setters
+//    public void setCPU(String CPU) {
+//        this.CPU=CPU;
+//    }
+//
+//    public void setRAM(String RAM) {
+//        this.RAM=RAM;
+//    }
+//
+//    public void setDisk(String disk) {
+//        this.disk=disk;
+//    }
 
     //Getters
     public String getCPU() {

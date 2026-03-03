@@ -20,11 +20,11 @@ public class Laptop implements device{
         // Only in Laptop subclass
         this.screenSize = screenSize;
     }
-
-    // Setter
-    public void setScreenSize(String screenSize) {
-        this.screenSize = screenSize;
-    }
+    // Cam Rieger - Remove setters to make class immutable
+//    // Setter
+//    public void setScreenSize(String screenSize) {
+//        this.screenSize = screenSize;
+//    }
 
     // Getter
     public String getScreenSize() {
