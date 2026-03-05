@@ -1,6 +1,8 @@
 //Desktop computer: adds GPU type
 
-public class Desktop {
+// Cam Rieger - the classes now implement the empty device interface, which allows them to 
+// 				be added to the same arrayList
+public class Desktop implements device{
     // Estefano: Uses an instance of the superclass instead of inheritance.
     private final Computer computer;
     String GPUType = null;
@@ -19,10 +21,11 @@ public class Desktop {
         this.GPUType = GPUType;
     }
 
-    // Setter
-    public void setGPUType(String GPUType) {
-        this.GPUType = GPUType;
-    }
+    // Cam Rieger - Remove setters to make class immutable
+//    // Setter
+//    public void setGPUType(String GPUType) {
+//        this.GPUType = GPUType;
+//    }
 
     // Getter
     public String getGPUType() {

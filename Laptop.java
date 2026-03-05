@@ -1,6 +1,8 @@
 //Laptop computer: adds screen size to other Computer info
 
-public class Laptop {
+// Cam Rieger - the classes now implement the empty device interface, which allows them to 
+// 				be added to the same arrayList
+public class Laptop implements device{
     // Estefano: Uses an instance of the superclass instead of inheritance.
     private final Computer computer;
     String screenSize = null;
@@ -18,11 +20,11 @@ public class Laptop {
         // Only in Laptop subclass
         this.screenSize = screenSize;
     }
-
-    // Setter
-    public void setScreenSize(String screenSize) {
-        this.screenSize = screenSize;
-    }
+    // Cam Rieger - Remove setters to make class immutable
+//    // Setter
+//    public void setScreenSize(String screenSize) {
+//        this.screenSize = screenSize;
+//    }
 
     // Getter
     public String getScreenSize() {
